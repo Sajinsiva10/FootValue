@@ -5,13 +5,13 @@ Projet de Data Analytics Engineering visant à transformer des données brutes i
 
 Le pipeline automatise :
 
-L’ingestion des données
+  L’ingestion des données
 
-Leur transformation et enrichissement
+  Leur transformation et enrichissement
 
-La modélisation relationnelle optimisée pour l’analyse
+  La modélisation relationnelle optimisée pour l’analyse
 
-L’alimentation de dashboards Power BI
+  L’alimentation de dashboards Power BI
 
 📊 551 216 lignes traitées
 🧠 Modèle relationnel optimisé pour l’analyse
@@ -22,88 +22,89 @@ L’alimentation de dashboards Power BI
 
 Fournir un modèle de données fiable permettant de :
 
-Analyser l’évolution du marché des joueurs
+  Analyser l’évolution du marché des joueurs
 
-Comparer les performances économiques des clubs
+  Comparer les performances économiques des clubs
 
-Étudier les tendances de valorisation
+  Étudier les tendances de valorisation
 
-Identifier les dynamiques par ligue
+  Identifier les dynamiques par ligue
 
 🏗️ Architecture Data
 
-Kaggle API → Python (Transformation & Feature Engineering) → MySQL (Modèle analytique) → Power BI
+  Kaggle API → Python (Transformation & Feature Engineering) → MySQL (Modèle analytique) → Power BI
 
-Orchestration via Apache Airflow
-Conteneurisation via Docker
+  Orchestration via Apache Airflow
+  Conteneurisation via Docker
 
 🔄 Pipeline analytique
 1️⃣ Ingestion des données
 
-Extraction automatisée via API Kaggle
+  Extraction automatisée via API Kaggle
 
-Centralisation des données brutes
+  Centralisation des données brutes
 
 2️⃣ Transformation & Feature Engineering
 
-Nettoyage avancé
+  Nettoyage avancé
 
-Normalisation des colonnes
+  Normalisation des colonnes
 
-Gestion des valeurs manquantes
+  Gestion des valeurs manquantes
 
-Création de variables analytiques
+  Création de variables analytiques
 
-Contrôle d’intégrité référentielle
+  Contrôle d’intégrité référentielle
 
 3️⃣ Modélisation analytique
 
 Conception d’un schéma relationnel optimisé pour la BI :
 
-Séparation des entités métiers (joueurs, clubs, compétitions)
+  Séparation des entités métiers (joueurs, clubs, compétitions)
 
-Table d’historique des valorisations
+  Table d’historique des valorisations
 
-Table saisonnière pour analyse temporelle
+  Table saisonnière pour analyse temporelle
 
-Indexation pour requêtes analytiques performantes
+  Indexation pour requêtes analytiques performantes
 
 🗄️ Modèle de données
 
 Base MySQL composée de 5 tables :
 
-Table	Rôle analytique
-competitions	Référentiel compétitions
-clubs	Référentiel clubs
-players	Entité principale joueurs
-player_valuations	Historique des valeurs marchandes
-player_seasons	Performance par saison
-Caractéristiques techniques
+  Table	Rôle analytique
+  competitions	Référentiel compétitions
+  clubs	Référentiel clubs
+  players	Entité principale joueurs
+  player_valuations	Historique des valeurs marchandes
+  player_seasons	Performance par saison
+  Caractéristiques techniques
 
-7 clés étrangères (intégrité métier)
+  7 clés étrangères (intégrité métier)
 
-15 index (optimisation des requêtes analytiques)
+  15 index (optimisation des requêtes analytiques)
 
-Modèle structuré pour requêtage BI
+  Modèle structuré pour requêtage BI
 
 📊 Couche Business Intelligence
 
 Les données alimentent 6 dashboards Power BI :
 
-Vue d’ensemble du marché
+  Vue d’ensemble du marché
 
-Analyse des 5 grandes ligues
+  Analyse des 5 grandes ligues
 
-Analyse individuelle joueur
+  Analyse individuelle joueur
 
-Analyse club
+  Analyse club
 
-Comparaison multi-joueurs
+  Comparaison multi-joueurs
 
-Tendances temporelles du marché
+  Tendances temporelles du marché
 
 Utilisation de :
 
-DAX pour les mesures analytiques
+  DAX pour les mesures analytiques
 
-Modèle relationnel optimisé pour les visualisations
+  Modèle relationnel optimisé pour les visualisations
+
